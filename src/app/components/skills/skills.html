@@ -1,0 +1,14 @@
+<div id="skills" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Skills</h2>
+    <div class="row">
+      <div class="col-md-4 mb-4" *ngFor="let category of skillCategories">
+        <h4 class="text-center">{{ category.name }}</h4>
+        <div class="text-center">
+          <span *ngFor="let skill of category.skills" class="badge bg-primary m-1 p-2">{{ skill }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
